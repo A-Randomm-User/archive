@@ -65,6 +65,14 @@
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/AppleStore-375380948/off/690000.plist",
   "Terabox": "https://1024terabox.com/s/1yllBrxQAdrLWuY5918A3ww",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1ZqAX6kozE0LYmI5hHqh0qw?pwd=1234"
+ },
+ {
+  "Version": "6100000",
+  "IPA ID": 894507365,
+  "iOS Support": "iOS 26.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/AppleStore-375380948/off/6100000.plist",
+  "Terabox": "https://1024terabox.com/s/1JU4tA39-PQUuMDxI1NkmUA",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1ILRt7aIi4M-oNZZcN8pwWw?pwd=1234"
  }
 ]
 }

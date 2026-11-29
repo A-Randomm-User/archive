@@ -1,6 +1,14 @@
 {
  "Universal":[
  {
+  "Version": "4.2.1",
+  "Release Date": "Nov 24, 2026",
+  "macOS Support": "macOS Monterey",
+  "Official Download Link": "https://dldir1v6.qq.com/weixin/Universal/Mac/WeChatMac_4.2.1.dmg",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1NVFZMpsKbEb2dYLekmMi6A?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/macOS-save/releases/download/wx/WeChatMac_4.2.1.dmg"
+ },
+ {
   "Version": "4.2.0",
   "Release Date": "Oct 27, 2026",
   "macOS Support": "macOS Monterey",
