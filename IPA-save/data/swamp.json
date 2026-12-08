@@ -617,7 +617,7 @@
   "Terabox": "https://1024terabox.com/s/1SRKkLAOlRKp5x7xRIZfxcA",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1_6hXSY57WfxJJsIVNDLYNA?pwd=1234"
  },{
-  "Version": "4.1.0",
+  "Version": "<b id=\"4.1.0\">4.1.0</b>",
   "IPA ID": 847259856,
   "iOS Support": "iOS 12.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.1.0.plist",
@@ -715,7 +715,7 @@
   "Terabox": "https://1024terabox.com/s/1DhN23eff71_rp1p-IEoazA",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1Vu-8fJ3yhjz-f80wDUxN3g?pwd=1234"
  },{
-  "Version": "4.6.0",
+  "Version": "<b id=\"4.6.0\">4.6.0</b>",
   "IPA ID": 878623343,
   "iOS Support": "iOS 13.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.6.0.plist",
@@ -785,7 +785,7 @@
   "Terabox": "https://1024terabox.com/s/1PykV_3_KXkcdiUFSsgmrvA",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1GD8XlAMNC6lXbLjDlmvdMg?pwd=1234"
  },{
-  "Version": "4.7.0",
+  "Version": "<b id=\"4.7.0\">4.7.0</b>",
   "IPA ID": 883168569,
   "iOS Support": "iOS 15.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.0.plist",
@@ -805,6 +805,34 @@
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.2.plist",
   "Terabox": "https://1024terabox.com/s/1Euvet-6_SFbOr-8k15G40g",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1xVPoH9qZXDKo7RUvueS5sQ"
+ },{
+  "Version": "4.7.5",
+  "IPA ID": 885371439,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.5.plist",
+  "Terabox": "https://1024terabox.com/s/16N3CQgQtUnnCxITcFj08JA",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1o1-qXi2KeunJVzeHoX8slw?pwd=1234"
+ },{
+  "Version": "4.7.8",
+  "IPA ID": 886380809,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.8.plist",
+  "Terabox": "https://1024terabox.com/s/1XBPGqhUHlRYktdkBL2doGw",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/12UF1y6NpNRkfUAZVngyYDw?pwd=1234"
+ },{
+  "Version": "4.7.9",
+  "IPA ID": 886524711,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.9.plist",
+  "Terabox": "https://1024terabox.com/s/1UYsOajTjiJOUMEdNwuwClQ",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1BxJXzxmE1eqmYzvnlBUQOg?pwd=1234"
+ },{
+  "Version": "4.7.10",
+  "IPA ID": 886873076,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/arm64/4.x/4.7.10.plist",
+  "Terabox": "https://1024terabox.com/s/1v3hbOEgHBMTGX7q7PMVRvw",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1wooBRmlMzbChYjUNctPGTQ?pwd=1234"
  }
 ],
 "Official":[
@@ -1054,7 +1082,7 @@
   "Terabox": "https://1024terabox.com/s/1o58JRo_WdbzTyhKSDx8xrQ",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1hhI01JY75UenhvoUiyS3BA?pwd=1234"
  },{
-  "Version": "4.1.0",
+  "Version": "<b id=\"4.1.0\">4.1.0</b>",
   "IPA ID": 847259856,
   "iOS Support": "iOS 12.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.1.0.plist",
@@ -1152,7 +1180,7 @@
   "Terabox": "https://1024terabox.com/s/1K1NY17sakaoyX6zHU-XxVQ",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1lbL4-vPl1ANgt3H7CfVnzg?pwd=1234"
  },{
-  "Version": "4.6.0",
+  "Version": "<b id=\"4.6.0\">4.6.0</b>",
   "IPA ID": 878623343,
   "iOS Support": "iOS 13.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.6.0.plist",
@@ -1226,7 +1254,7 @@
   "Terabox": "https://1024terabox.com/s/1YLTl1s-IxMOrbDVA7FHdVA",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1agELRIUR8bKqxvjGeDCLVg?pwd=1234"
  },{
-  "Version": "4.7.0",
+  "Version": "<b id=\"4.7.0\">4.7.0</b>",
   "IPA ID": 883168569,
   "iOS Support": "iOS 15.0+",
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.7.0.plist",
@@ -1365,6 +1393,27 @@
   "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.8.10.plist",
   "Terabox": "https://1024terabox.com/s/1AeNV1Pd5gVZpQbT1TLEe5w",
   "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1GXgrHtDxFLp3_LlXjr9iEA?pwd=1234"
+ },{
+  "Version": "4.9.0",
+  "IPA ID": 895473000,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.9.0.plist",
+  "Terabox": "https://1024terabox.com/s/1PmfwIFrfSrS-7yWInhZtCg",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1x6QRpRdAUnjBaxei38IuXQ?pwd=1234"
+ },{
+  "Version": "4.9.1",
+  "IPA ID": 896404098,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.9.1.plist",
+  "Terabox": "https://1024terabox.com/s/1dsmXuNo8VKuFxsxMmnqGFQ",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1a6ae2ZLIiXTnEXdnQOhXow?pwd=1234"
+ },{
+  "Version": "4.9.2",
+  "IPA ID": 897097814,
+  "iOS Support": "iOS 15.0+",
+  "Online Install": "itms-services://?action=download-manifest&url=https://a-randomm-user.github.io/IPA-save-ol/Swamp-718153412/off/4.x/4.9.2.plist",
+  "Terabox": "https://1024terabox.com/s/11vEEqMVYN1jyGWSlxGahZw",
+  "Baidu Netdisk <br> Password 1234": "https://pan.baidu.com/s/1a6ae2ZLIiXTnEXdnQOhXow?pwd=1234"
  }
 ]
 }
