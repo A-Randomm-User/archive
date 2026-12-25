@@ -2,6 +2,13 @@
 "32-bit Version":[
  {
   "Version": "9.9.38",
+  "Release Date": "Dec 12, 2026",
+  "Official Download Link": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/048c4216/QQ9.9.38.55539_x86.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1l6TysHKWECoVqhkJKHGv6Q?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/qq/QQ9.9.38.55539_x86.exe"
+ },
+ {
+  "Version": "9.9.38",
   "Release Date": "Nov 24, 2026",
   "Official Download Link": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c2c6fcad/QQ9.9.38.54985_x86.exe",
   "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1-AlJvwm4OzQN987c54lnyA?pwd=1234",
@@ -116,6 +123,13 @@
 "ARM Version":[
  {
   "Version": "9.9.38",
+  "Release Date": "Dec 12, 2026",
+  "Official Download Link": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/5049c626/QQ9.9.38.55539_arm64.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/15XIYXemIck7jluDhpUwvQA?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/qq/QQ9.9.38.55539_arm64.exe"
+ },
+ {
+  "Version": "9.9.38",
   "Release Date": "Nov 24, 2026",
   "Official Download Link": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/db9d228d/QQ9.9.38.54985_arm64.exe",
   "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1CDpFcIS4Oa8G-bOWIMZpog?pwd=1234",
@@ -228,6 +242,13 @@
  }
 ],
 "Universal Version":[
+ {
+  "Version": "9.9.38",
+  "Release Date": "Dec 12, 2026",
+  "Official Download Link": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/048c4216/QQ9.9.38.55539_x64.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1lhnc5RP9ArcrdTY8tbNsgg?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/qq/QQ9.9.38.55539_x64.exe"
+ },
  {
   "Version": "9.9.38",
   "Release Date": "Nov 24, 2026",

@@ -1,6 +1,20 @@
 {
 "x64":[
  {
+  "Version": "9.25",
+  "Release Date": "Dec 7, 2026",
+  "Official Download Link": "https://d-app6.i4.cn/i4tools/V9/9.25/i4Tools_v9.25.017_Setup_x64.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1SCDixOg1A8Gc53RRPETBYA",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/i4tool/i4Tools_v9.25.017_Setup_x64.exe"
+ },
+ {
+  "Version": "8.61",
+  "Release Date": "Nov 27, 2026",
+  "Official Download Link": "https://d-app6.i4.cn/i4tools/V8/8.61/i4Tools8_v8.61.019_Setup_x64.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1MoyZoeNUqUfe4Bwc8BIhwQ",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/i4tool/i4Tools8_v8.60.019_Setup_x64.exe"
+ },
+ {
   "Version": "9.22",
   "Release Date": "Nov 3, 2026",
   "Official Download Link": "https://d-app6.i4.cn/i4tools/V9/9.22/i4Tools_v9.22.032_Setup_x64.exe",
@@ -128,6 +142,20 @@
  }
 ],
 "x86":[
+ {
+  "Version": "9.25",
+  "Release Date": "Dec 7, 2026",
+  "Official Download Link": "https://d-app6.i4.cn/i4tools/V9/9.25/i4Tools_v9.25.017_Setup_x86.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1AX3UdU5Q0kYc7Sv6J1UcHw?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/i4tool/i4Tools_v9.25.017_Setup_x86.exe"
+ },
+ {
+  "Version": "8.61",
+  "Release Date": "Nov 27, 2026",
+  "Official Download Link": "https://d-app6.i4.cn/i4tools/V8/8.61/i4Tools8_v8.61.019_Setup_x86.exe",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1xFxc6Re8k5It8ysU1Qmu6A?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/EXE-save/releases/download/i4tool/i4Tools8_v8.60.019_Setup_x86.exe"
+ },
  {
   "Version": "9.22",
   "Release Date": "Nov 3, 2026",

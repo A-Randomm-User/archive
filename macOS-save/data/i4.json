@@ -1,6 +1,14 @@
 {
 "Intel Mac":[
  {
+  "Version": "9.16",
+  "Release Date": "December 23, 2026",
+  "macOS Support": "macOS High Sierra",
+  "Official Download Link": "https://d-updater.i4.cn/i4tools9/download/macos/x64/i4Tools_v9.16.003_x64.dmg",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1sJM8udrGyzR54TkQZXRtMw",
+  "Github": "https://github.com/A-Randomm-User/macOS-save/releases/download/i4Tools/i4Tools_v9.16.003_x64.dmg"
+ },
+ {
   "Version": "9.12",
   "Release Date": "November 11, 2026",
   "macOS Support": "macOS High Sierra",
@@ -90,6 +98,14 @@
  }
 ],
 "Apple Silicon Mac":[
+ {
+  "Version": "9.16",
+  "Release Date": "December 23, 2026",
+  "macOS Support": "macOS High Sierra",
+  "Official Download Link": "https://d-updater.i4.cn/i4tools9/download/macos/arm64/i4Tools_v9.16.003_arm64.dmg",
+  "Baidu Netdisk <br> (Password 1234)": "https://pan.baidu.com/s/1VbeM7AcBPspxq4NcbwlCEg?pwd=1234",
+  "Github": "https://github.com/A-Randomm-User/macOS-save/releases/download/i4Tools/i4Tools_v9.16.003_arm64.dmg"
+ },
  {
   "Version": "9.12",
   "Release Date": "November 11, 2026",
